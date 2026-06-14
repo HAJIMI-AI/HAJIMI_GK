@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest add tabs card dialog table select input textarea toast badge separator tooltip accordion sheet popover label form --yes)",
+      "Bash(npx shadcn@latest add tabs --yes)",
+      "Bash(npx shadcn@latest add card dialog table select input textarea badge separator tooltip accordion sheet popover label --yes)",
+      "Bash(npx shadcn@latest add switch --yes)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
